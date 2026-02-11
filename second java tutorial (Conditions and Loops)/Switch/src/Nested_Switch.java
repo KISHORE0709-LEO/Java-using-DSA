@@ -27,5 +27,22 @@ public class Nested_Switch {
             default:
                 System.out.println("Enter correct Emp Id");
         }
+
+        /*
+        switch (empID) {
+            case 1 -> System.out.println("Kishore");
+            case 2 -> System.out.println("Rahul");
+            case 3 -> {
+                System.out.println("Emp number 3");
+                switch (department) {
+                    case "IT" -> System.out.println("IT department");
+                    case "Management" -> System.out.println("Management department");
+                    default -> System.out.println("No department");
+                }
+            }
+            default -> System.out.println("Enter correct Emp Id");
+        }
+
+         */
     }
 }
